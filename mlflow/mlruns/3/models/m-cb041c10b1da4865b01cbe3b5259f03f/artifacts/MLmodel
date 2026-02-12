@@ -1,0 +1,23 @@
+artifact_path: file:C:/Users/dhima/Downloads/mlflow/mlruns/3/models/m-cb041c10b1da4865b01cbe3b5259f03f/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.13.1
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.7.0
+    skops_trusted_types: null
+mlflow_version: 3.9.0
+model_id: m-cb041c10b1da4865b01cbe3b5259f03f
+model_size_bytes: 449356
+model_uuid: m-cb041c10b1da4865b01cbe3b5259f03f
+prompts: null
+run_id: 383e1c8fa0624a23be2992efb7786202
+utc_time_created: '2026-02-12 06:58:10.865608'
